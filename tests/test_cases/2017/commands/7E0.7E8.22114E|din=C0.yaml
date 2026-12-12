@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22114E|din=C0
+test_cases:
+- expected_values:
+    MAXIMA_AF_ALPHA_B1: 29.01961
+  response: '7E8 04 62 11 4E 4A '
+- expected_values:
+    MAXIMA_AF_ALPHA_B1: 30.19608
+  response: '7E8 04 62 11 4E 4D '
+- expected_values:
+    MAXIMA_AF_ALPHA_B1: 0
+  response: 7E80462114E00
+- expected_values:
+    MAXIMA_AF_ALPHA_B1: 41.17647
+  response: 7E80462114E69

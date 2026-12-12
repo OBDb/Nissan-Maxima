@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221146|din=C0
+test_cases:
+- expected_values:
+    MAXIMA_7E0_1146_RAW: 131
+  response: '7E8 04 62 11 46 83 '
+- expected_values:
+    MAXIMA_7E0_1146_RAW: 0
+  response: '7E80462114600'
+- expected_values:
+    MAXIMA_7E0_1146_RAW: 131
+  response: '7E80462114683'
+- expected_values:
+    MAXIMA_7E0_1146_RAW: 135
+  response: '7E80462114687'

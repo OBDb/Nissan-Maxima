@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.221102|din=C0,dout=81
+test_cases:
+- expected_values:
+    MAXIMA_7E0_1102_RAW: 0
+  response: '7E80462110200'
+- expected_values:
+    MAXIMA_7E0_1102_RAW: 2
+  response: '7E80462110202'
+- expected_values:
+    MAXIMA_7E0_1102_RAW: 4
+  response: '7E80462110204'
+- expected_values:
+    MAXIMA_7E0_1102_RAW: 5
+  response: '7E80462110205'
+- expected_values:
+    MAXIMA_7E0_1102_RAW: 7
+  response: '7E80462110207'
+- expected_values:
+    MAXIMA_7E0_1102_RAW: 18
+  response: '7E80462110212'
+- expected_values:
+    MAXIMA_7E0_1102_RAW: 34
+  response: '7E80462110222'
+- expected_values:
+    MAXIMA_7E0_1102_RAW: 40
+  response: '7E80462110228'
+- expected_values:
+    MAXIMA_7E0_1102_RAW: 45
+  response: 7E8046211022D

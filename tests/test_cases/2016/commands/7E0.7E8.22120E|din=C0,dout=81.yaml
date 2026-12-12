@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.22120E|din=C0,dout=81
+test_cases:
+- expected_values:
+    MAXIMA_PEDAL_POTENTIOMETER_TRACK_2_V: 0.76
+  response: 7E80562120E0098
+- expected_values:
+    MAXIMA_PEDAL_POTENTIOMETER_TRACK_2_V: 0.85
+  response: 7E80562120E00AA
+- expected_values:
+    MAXIMA_PEDAL_POTENTIOMETER_TRACK_2_V: 1.26
+  response: 7E80562120E00FC
+- expected_values:
+    MAXIMA_PEDAL_POTENTIOMETER_TRACK_2_V: 1.61
+  response: 7E80562120E0142
+- expected_values:
+    MAXIMA_PEDAL_POTENTIOMETER_TRACK_2_V: 1.64
+  response: 7E80562120E0148

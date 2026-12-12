@@ -1,0 +1,22 @@
+command_id: 7E0.7E8.221304|din=C0,dout=81
+test_cases:
+- expected_values:
+    MAXIMA_COMPUTER_AFTER_IGNITION: 1
+    MAXIMA_HEATER_FAN_SWITCH: 0
+  response: '7E8 05 62 13 04 80 90 '
+- expected_values:
+    MAXIMA_COMPUTER_AFTER_IGNITION: 1
+    MAXIMA_HEATER_FAN_SWITCH: 1
+  response: '7E8 05 62 13 04 90 90 '
+- expected_values:
+    MAXIMA_COMPUTER_AFTER_IGNITION: 0
+    MAXIMA_HEATER_FAN_SWITCH: 0
+  response: '7E8056213040090'
+- expected_values:
+    MAXIMA_COMPUTER_AFTER_IGNITION: 1
+    MAXIMA_HEATER_FAN_SWITCH: 0
+  response: '7E8056213048090'
+- expected_values:
+    MAXIMA_COMPUTER_AFTER_IGNITION: 1
+    MAXIMA_HEATER_FAN_SWITCH: 1
+  response: '7E8056213049090'

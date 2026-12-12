@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22130C|din=C0,dout=81
+test_cases:
+- expected_values:
+    MAXIMA_7E0_130C_RAW: 57825
+  response: 7E80562130CE1E1

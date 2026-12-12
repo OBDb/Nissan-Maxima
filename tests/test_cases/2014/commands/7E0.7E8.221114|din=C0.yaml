@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221114|din=C0
+test_cases:
+- expected_values:
+    MAXIMA_FLI_1114: 2.35294
+  response: '7E80462111406'
+- expected_values:
+    MAXIMA_FLI_1114: 28.62745
+  response: '7E80462111449'
